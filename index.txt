@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2 class="logo">DevPortfolio</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Introduction -->
+    <section id="about" class="section">
+        <h1>Hello, I'm <span>Software Developer</span></h1>
+        <p>
+            Passionate software developer with experience in building modern web
+            applications. Skilled in JavaScript, Python, React, and backend technologies.
+            Seeking opportunities to create impactful digital solutions.
+        </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Expense Tracker App</h3>
+            <p>A web app to track daily expenses and visualize spending habits.</p>
+            <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+            <a href="#">GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Weather Forecast App</h3>
+            <p>Displays real-time weather data using an external API.</p>
+            <p><strong>Tech:</strong> JavaScript, API, CSS</p>
+            <a href="#">Live Demo</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio showcasing skills and projects.</p>
+            <p><strong>Tech:</strong> HTML, CSS, JS</p>
+            <a href="#">GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Task Manager</h3>
+            <p>CRUD-based task management application.</p>
+            <p><strong>Tech:</strong> React, Node.js</p>
+            <a href="#">GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Login & Registration System</h3>
+            <p>Secure authentication system with validation.</p>
+            <p><strong>Tech:</strong> JavaScript, Firebase</p>
+            <a href="#">GitHub</a>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+
+        <div class="skills-grid">
+            <div>
+                <h3>Programming Languages</h3>
+                <ul>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>Java</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Frameworks & Libraries</h3>
+                <ul>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>Bootstrap</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Tools & Technologies</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>Docker</li>
+                    <li>REST APIs</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Soft Skills</h3>
+                <ul>
+                    <li>Problem Solving</li>
+                    <li>Teamwork</li>
+                    <li>Communication</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+        <h2>Experience</h2>
+        <div class="experience-card">
+            <h3>Software Developer Intern</h3>
+            <p><strong>Company:</strong> XYZ Tech</p>
+            <p><strong>Duration:</strong> Jan 2024 – Jun 2024</p>
+            <ul>
+                <li>Developed frontend features using React</li>
+                <li>Integrated REST APIs</li>
+                <li>Collaborated in Agile teams</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+        <h2>Education</h2>
+        <p><strong>Bachelor of Computer Science</strong></p>
+        <p>ABC University</p>
+        <p>Graduated: 2024</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Email: developer@email.com</p>
+        <p>LinkedIn: linkedin.com/in/developer</p>
+        <p>GitHub: github.com/developer</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Software Developer Portfolio</p>
+    </footer>
+
+</body>
+</html>

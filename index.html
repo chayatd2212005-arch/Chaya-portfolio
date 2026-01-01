@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chaya T D | Software Developer Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    padding: 40px;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+    animation: fadeIn 1.2s ease;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    color: #1e40af;
+    animation: slideDown 1s ease;
+}
+
+header p {
+    margin-top: 10px;
+    color: #555;
+}
+
+/* Sections */
+section {
+    margin-bottom: 35px;
+    padding: 25px;
+    border-radius: 14px;
+    background: #f8fafc;
+    animation: slideUp 0.8s ease forwards;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+section h2 {
+    color: #4338ca;
+    margin-bottom: 15px;
+    border-left: 6px solid #4338ca;
+    padding-left: 12px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Projects */
+.project-title {
+    font-weight: bold;
+    color: #2563eb;
+    margin-top: 12px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>Chaya T D</h1>
+    <p>Email: chayatd@email.com | Phone: +91-6360604924 | LinkedIn: linkedin.com/in/chayatd</p>
+</header>
+
+<section>
+    <h2>Summary</h2>
+    <p>
+        I am a Computer Science and Engineering graduate with a strong passion for
+        software development and web technologies. I enjoy building clean,
+        user-friendly applications and continuously enhancing my technical skills
+        to contribute effectively in a professional environment.
+    </p>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <p><strong>College:</strong> Rajeev Institute of Technology</p>
+    <p><strong>Degree:</strong> Bachelor of Engineering in Computer Science and Engineering</p>
+    <p><strong>Years Attended:</strong> 2022 – 2026</p>
+    <p><strong>Relevant Coursework:</strong> Data Structures, Web Development, Database Management Systems, Operating Systems</p>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <ul>
+        <li><strong>Programming Languages:</strong> Python, Java, JavaScript</li>
+        <li><strong>Frameworks & Tools:</strong> React, Node.js, Git, GitHub</li>
+        <li><strong>Databases:</strong> MySQL, MongoDB</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <p class="project-title">Expense Tracker Application</p>
+    <p>
+        Developed a web-based application to manage daily income and expenses with
+        a clean user interface.
+        <br><strong>Technologies:</strong> HTML, CSS, JavaScript
+    </p>
+
+    <p class="project-title">Student Management System</p>
+    <p>
+        Built a CRUD-based system to manage student records efficiently.
+        <br><strong>Technologies:</strong> Java, MySQL
+    </p>
+
+    <p class="project-title">Weather Forecast Application</p>
+    <p>
+        Created a real-time weather application using public APIs.
+        <br><strong>Technologies:</strong> JavaScript, REST API
+    </p>
+</section>
+
+<section>
+    <h2> Intership Experience</h2>
+    <p><strong>Software Developer Intern</strong></p>
+    <p>Maind Matrix | Sept 2025 – Jun 2026</p>
+    <ul>
+        <li>Assisted in developing web modules using JavaScript</li>
+        <li>Worked with team members to debug and improve application performance</li>
+        <li>Gained experience in version control using Git</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Certifications</h2>
+    <ul>
+        <li>AWS Certified Developer – Associate</li>
+        <li>Microsoft Azure Fundamentals</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Personal Projects & Contributions</h2>
+    <p>
+        Actively working on personal web development projects and exploring
+        open-source contributions to enhance practical skills.
+    </p>
+</section>
+
+<section>
+    <h2>Additional Information</h2>
+    <p>
+        <strong>Interests:</strong> Web Development, UI Design, Problem Solving<br>
+        <strong>Languages Spoken:</strong> English, Kannada
+    </p>
+</section>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const sections = document.querySelectorAll("section");
+    sections.forEach((section, index) => {
+        section.style.animationDelay = `${index * 0.15}s`;
+    });
+});
+</script>
+
+</body>
+</html>
